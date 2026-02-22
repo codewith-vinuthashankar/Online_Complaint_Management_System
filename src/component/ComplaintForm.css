@@ -1,0 +1,31 @@
+.form-container {
+  height: 100vh;
+background-image: url("https://media.istockphoto.com/id/1044676028/photo/young-woman-with-disgusted-expression-repulsing-something-isolated-on-the-pink.jpg?s=612x612&w=0&k=20&c=OpImWkSTplGS1ykX974BwQsh6krtWBL5Ki6TwHahQp0=");
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  width: 350px;
+}
+
+.aunty-image {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.form-box input {
+  padding: 10px;
+  width: 90%;
+  margin-bottom: 15px;
+}
+
+.form-box button {
+  padding: 10px 20px;
+  cursor: pointer;
+}

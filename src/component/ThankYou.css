@@ -1,0 +1,16 @@
+.thankyou-container {
+  height: 100vh;
+  background-image: url("https://thumbs.dreamstime.com/b/charming-cartoon-illustration-cute-girl-holding-thank-you-sign-artwork-exudes-warmth-gratitude-perfect-410572910.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.thankyou-box {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
